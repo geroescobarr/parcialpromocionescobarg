@@ -1,0 +1,21 @@
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Base de datos H2 local
+data/
+
+# Variables de entorno (NO subir)
+.env
+
+# IDE - VS Code
+.vscode/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+
+# IDE - Eclipse / STS
+.classpath
+.project
+.settings/
