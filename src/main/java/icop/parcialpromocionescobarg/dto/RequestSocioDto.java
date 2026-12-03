@@ -1,0 +1,15 @@
+package icop.parcialpromocionescobarg.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class RequestSocioDto {
+
+    private String nombre;
+    private String apellido;
+    private String dni;
+}
